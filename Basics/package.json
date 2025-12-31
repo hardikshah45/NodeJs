@@ -1,0 +1,15 @@
+{
+  "name": "modules",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Hardik Shah",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "@types/node": "^25.0.3"
+  }
+}
